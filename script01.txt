@@ -1,0 +1,13 @@
+# Application Setup Script
+# This script is uploaded to Azure Storage for VM initialization
+
+Write-Host "Starting application setup..."
+Write-Host "Installing required components..."
+
+# Install IIS
+Install-WindowsFeature -Name Web-Server -IncludeManagementTools
+
+# Install .NET Runtime
+# Add your dotnet runtime installation steps here
+
+Write-Host "Application setup complete."

@@ -1,0 +1,6 @@
+# Ignore all terraform state files
+*.tfstate
+*.tfstate.*
+
+# Ignore the local provider cache
+.terraform/
